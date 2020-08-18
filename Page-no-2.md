@@ -1,1 +1,1 @@
-New info added to home page.
+New info added to [home page](https://github.com/DawidZet/myrep/wiki) page.
